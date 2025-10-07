@@ -1,0 +1,25 @@
+<ul nz-menu nzMode="inline" class="side-bar">
+	<li nz-menu-item>
+        <a [routerLink]="['/admin']">
+            <span nz-icon nzType="mail"></span>
+        Tiendas
+        </a>
+	</li>
+    <li nz-menu-item>
+        <a [routerLink]="['/admin', 'products']">
+            <span nz-icon nzType="mail"></span>
+        Productos
+    </li>
+    <li nz-menu-item>
+        <a [routerLink]="['/admin', 'invoices']">
+            <span nz-icon nzType="mail"></span>
+        Facturas
+        </a>
+    </li>
+    <li nz-menu-item>
+        <a [routerLink]="['/admin', 'orders']" routerLinkActive="ant">
+            <span nz-icon nzType="mail"></span>
+        Ordenes
+        </a>
+    </li>
+</ul>
