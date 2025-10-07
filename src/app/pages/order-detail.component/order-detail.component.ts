@@ -9,6 +9,7 @@ import { OnInit } from '@angular/core';
   standalone: false
 })
 export class OrderDetailComponent implements OnInit {
+  id? : string | null;
   constructor(
     private route: ActivatedRoute
   ){}
