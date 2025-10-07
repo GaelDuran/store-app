@@ -14,6 +14,7 @@ import { NzIconModule } from 'ng-zorro-antd/icon';
 import { NzButtonModule } from 'ng-zorro-antd/button';
 import { NzCardModule } from 'ng-zorro-antd/card';
 import { OrderDetailComponent } from './order-detail.component/order-detail.component';
+import { NzTagModule } from 'ng-zorro-antd/tag';
 
 
 
@@ -32,7 +33,8 @@ import { OrderDetailComponent } from './order-detail.component/order-detail.comp
     NzTableModule,
     NzIconModule,
     NzButtonModule,
-    NzCardModule
+    NzCardModule,
+    NzTagModule
   ],
   providers: [ShopService, OrderService],
   exports: [

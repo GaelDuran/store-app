@@ -11,7 +11,12 @@
         <tr *ngFor="let order of orders">
             <td> {{ order.id } }</td>
             <td> {{ order.user.firstName }} {{ order.user.lastName }} </td>
-            <td> {{ order.total | currency }} </td>
+            <td> 
+                <nz-tag nzColor="green" [nzBordered]="false">
+                    {{ order.total | currency }}
+                </nz-tag>
+            
+            </td>
             <td> {{ order.createdAt | date: 'dd/MM/yyyy' }} </td>
             <td>
                 <button [routerLink]="['/admin/orders',order.id]" nz-button nzType="primary" nzSize="small">
